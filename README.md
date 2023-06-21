@@ -7,7 +7,7 @@ tags:
 - causal-lm
 license: mit
 datasets:
-- the_pile
+- EleutherAI/pile
 ---
 
 # GPT-Neo 125M
