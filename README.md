@@ -88,3 +88,16 @@ To cite this model, use
 }
 
 ```
+# [Open LLM Leaderboard Evaluation Results](https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard)
+Detailed results can be found [here](https://huggingface.co/datasets/open-llm-leaderboard/details_EleutherAI__gpt-neo-125m)
+
+| Metric                | Value                     |
+|-----------------------|---------------------------|
+| Avg.                  | 25.79   |
+| ARC (25-shot)         | 22.95          |
+| HellaSwag (10-shot)   | 30.26    |
+| MMLU (5-shot)         | 25.97         |
+| TruthfulQA (0-shot)   | 45.58   |
+| Winogrande (5-shot)   | 51.78   |
+| GSM8K (5-shot)        | 0.3        |
+| DROP (3-shot)         | 3.69         |
