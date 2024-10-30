@@ -8,6 +8,7 @@ tags:
 license: mit
 datasets:
 - EleutherAI/pile
+pipeline_tag: text-generation
 ---
 
 # GPT-Neo 125M
